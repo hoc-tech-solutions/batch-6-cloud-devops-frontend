@@ -91,7 +91,7 @@ export const useChat = () => {
       const aiResponseMessage: Message = {
         id: (Date.now() + 1).toString(),
         content: aiResponse?.content || 'No response',
-        sender: 'assistant',
+        sender: 'ai',
         timestamp: new Date(aiResponse?.timestamp || Date.now()),
       };
 
